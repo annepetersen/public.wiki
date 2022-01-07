@@ -1,0 +1,1 @@
+[Forest Service permitting](https://github.com/USDAForestService/fs-open-forest/wiki/Usability-Testing-Special-Uses-(Non-Commercial-and-Outfitters-modules))
